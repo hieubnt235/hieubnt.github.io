@@ -1,0 +1,8 @@
+baseURL = 'https://hieubnt.github.io/'
+languageCode = 'en-us'
+title = "Hieu's blog"
+theme = 'ananke'
+
+[caches]
+[caches.images]
+dir = ':cacheDir/images'
